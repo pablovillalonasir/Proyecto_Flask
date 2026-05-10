@@ -1,0 +1,1379 @@
+[
+  {
+    "nombre": "24 horas",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Logotipo_del_Canal_24_Horas.png",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/57d1a22064f5d85712b20dab?volume=0",
+        "https://www.24horas.cl/envivo/"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/689ba606ecfe7915e1f8f741.m3u8"
+      ],
+      "yt_id": "UCTXNz3gjAypWp3EhlIATEJQ",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "24horas_tvn"
+    },
+    "sitio_oficial": "https://www.24horas.cl/envivo/",
+    "país": "cl",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "Meganoticias",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/be/Meganoticias2019.png",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/mega",
+        "https://www.mega.cl/senal-en-vivo/"
+      ],
+      "m3u8_url": [
+        "https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "meganoticiascl"
+    },
+    "sitio_oficial": "https://www.mega.cl/",
+    "país": "cl",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "T13 - Teletrece",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/09/Logotipo_de_Teletrece.svg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/t13",
+        "https://www.t13.cl/en-vivo"
+      ],
+      "m3u8_url": [
+        "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8",
+        "https://jireh-4-hls-video-cl-isp.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist_900.m3u8"
+      ],
+      "yt_id": "UCsRnhjcUCR78Q3Ud6OXCTNg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "t13envivo"
+    },
+    "sitio_oficial": "https://www.t13.cl/en-vivo",
+    "país": "cl",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "CNN Chile",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/04/Logo_cnnchile.png",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/cnn",
+        "https://www.cnnchile.com/page/en-vivo/"
+      ],
+      "m3u8_url": [
+        "https://redirector.rudo.video/hls-video/lvcl5/cnn/cnn.smil/playlist.m3u8?DVR",
+        "https://jireh-2-hls-video-cl-vtr.dps.live/hls-video/lvcl5/cnn/cnn.smil/cnn/livestream1/chunks.m3u8",
+        "https://jireh-4-hls-video-cl-isp.dps.live/hls-video/lvcl5/cnn/cnn.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.cnnchile.com/page/en-vivo/",
+    "país": "cl",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "CHV Noticias",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c7/CHV_Noticias_2018.png",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/6491ced935a5833c47dd7f41?volume=0",
+        "https://www.chvnoticias.cl/senal-online/",
+        "https://rudo.video/live/chvn"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/6491ced935a5833c47dd7f41.m3u8"
+      ],
+      "yt_id": "UCRsUoZYC1ULUspipMRnMhwg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "chv_noticias"
+    },
+    "sitio_oficial": "https://www.chvnoticias.cl/senal-online/",
+    "país": "cl",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "El Mostrador",
+    "logo": "https://graph.facebook.com/elmostrador/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCAOZvFm0xSBcom35r6-mcEA",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.elmostrador.cl/",
+    "país": "cl",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "La Tercera",
+    "logo": "https://assets.stickpng.com/images/5c091be92c6641059597e374.png",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCEQ_IiWGNvyvwSF3Sd-aQFA",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.youtube.com/channel/UCEQ_IiWGNvyvwSF3Sd-aQFA",
+    "país": "cl",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "Radio Cooperativa",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Radio_Cooperativa_Logo.svg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/coopetv",
+        "https://unlimited11-cl.dps.live/cooperativafm/aac/icecast.audio"
+      ],
+      "m3u8_url": [
+        "https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8"
+      ],
+      "yt_id": "UC13uZwIWmnmBJQuiTJWbVhQ",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "http://programas.cooperativa.cl/showalairelibre/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Biobio TV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Biobio_TV_logo.jpg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/bbtv",
+        "https://rudo.video/live/bbclccp"
+      ],
+      "m3u8_url": [
+        "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
+        "https://pantera1-100gb-cl-movistar.dps.live/bbclccp/bbclccp.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCuvM3c8rmdApmk-g22shZ7w",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.biobiochile.cl/biobiotv/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio ADN",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c2/ADN_Radio_Chile.svg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/adntv"
+      ],
+      "m3u8_url": [
+        "https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8",
+        "https://jireh-2-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCczkrFICr0xEgDsk51zZojA",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.adnradio.cl/noticias/videos/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Duna",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/59/Logo_Radio_Duna_2005.jpg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/dunatv"
+      ],
+      "m3u8_url": [
+        "https://unlimited2-cl-isp.dps.live/dunatv/dunatv.smil/playlist.m3u8",
+        "https://unlimited1-cl-isp.dps.live/dunatv/dunatv.smil/playlist.m3u8"
+      ],
+      "yt_id": "UC2dUjKdv0sezxuflNK4w8Pg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.duna.cl/tv/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Infinita",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Radio_Infinita_logo_2023.jpg",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/63a066e54ed536087960b550?volume=0"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/63a066e54ed536087960b550.m3u8"
+      ],
+      "yt_id": "UCqRSHnlmSRcHEnr0TjmmKow",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "http://www.infinita.cl/home/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Universo",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Logo_Radio_Universo.png",
+    "señales": {
+      "iframe_url": [
+        "https://redirector.dps.live/universo/aac/icecast.audio"
+      ],
+      "m3u8_url": [],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.universo.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio AE Radio DuocUC",
+    "logo": "https://www.aeradio.cl/wp-content/uploads/2024/04/AE-RADIO-2024.png",
+    "señales": {
+      "iframe_url": [
+        "https://live.grupoz.cl/3e3852b5c1ea7821ab9cdfadbbe735f2"
+      ],
+      "m3u8_url": [
+        "https://tls-cl.cdnz.cl/aeradio/live/playlist.m3u8"
+      ],
+      "yt_id": "UCZNfM5NJgXg1khL1D2_80Xg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.aeradio.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Carolina TV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Logo_Radio_Carolina_2020.png",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/63a06468117f42713374addd?volume=0"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/63a06468117f42713374addd.m3u8"
+      ],
+      "yt_id": "UCmleXhXwXkhuL17RkSGAMXg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "radiocarolina"
+    },
+    "sitio_oficial": "https://www.carolina.cl/tv/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Carolina 2 TV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Logo_Radio_Carolina_2020.png",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/carolinatv2"
+      ],
+      "m3u8_url": [
+        "https://jireh-1-hls-video-cl-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/carolinatv2/carolinatv2.smil/playlist.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.carolina.cl/carolina2/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Romántica TV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Marca-radio-romantica.jpg",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/63a0674c1137d408b45d4821?volume=0"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/63a0674c1137d408b45d4821.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.romantica.cl/romantica-tv/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Genial 100.5 FM",
+    "logo": "https://graph.facebook.com/RadioGenialFM/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [
+        "https://medios.tustreaming.cl/radiogenial/"
+      ],
+      "m3u8_url": [
+        "https://v1.tustreaming.cl:19360/genialtv/genialtv.m3u8"
+      ],
+      "yt_id": "UCAIX5A-P4AZhcHRXqMJL_vA",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://radiogenial.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio La Clave",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/36/Logo_La_Clave_2019.png",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/laclavetv"
+      ],
+      "m3u8_url": [
+        "https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8",
+        "https://pantera1-100gb-cl-movistar.dps.live/laclavetv/laclavetv.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCKGi2oU9Eoa5dJAIE7K60gA",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "radiolaclave"
+    },
+    "sitio_oficial": "https://radiolaclave.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio El Conquistador FM",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Radio_El_Conquistador_91.3_FM.jpg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/elconquistadortv"
+      ],
+      "m3u8_url": [
+        "https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/elconquistadortv/elconquistadortv.smil/playlist.m3u8",
+        "https://v1.tustreaming.cl/conquistadorconcepcion/index.m3u8"
+      ],
+      "yt_id": "UCiBkbU6jMFk1wRsgpCt_Rdw",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "elconquistadortv"
+    },
+    "sitio_oficial": "https://www.elconquistadorfm.net/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Folclor de Chile",
+    "logo": "https://graph.facebook.com/radiofolclor.dechile/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UC0Hl8kJe8Xwv8g63Q4qefQg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://radiofolclordechile.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio El Sembrador",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Radio_El_Sembrador.png",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://tv.streaming-chile.com:19360/elsembrador/elsembrador.m3u8"
+      ],
+      "yt_id": "UCKkS0gNNF3QdT2_xmSpOeng",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://tv.radioelsembrador.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Ñuble 89.7 FM",
+    "logo": "https://graph.facebook.com/laNuble/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [
+        "https://streaming.comunicacioneschile.net/9358/stream"
+      ],
+      "m3u8_url": [
+        "https://live.tvcontrolcp.com:1936/rnuble/rnuble/playlist.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://radionuble.cl/v1/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Alternativa FM (Huasco)",
+    "logo": "https://i0.wp.com/alternativatv.cl/wp-content/uploads/2022/11/cropped-Logo-Red-Alternativa.png",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://5eaccbab48461.streamlock.net:1936/8216/8216/playlist.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.alternativafm.cl/p/alternativa-tv.html",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Universidad de Chile",
+    "logo": "https://graph.facebook.com/RadioUniversidaddeChile/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [
+        "https://radio.uchile.cl/senal-en-vivo/",
+        "https://sonic-us.streaming-chile.com/8186/stream"
+      ],
+      "m3u8_url": [],
+      "yt_id": "UCLFjv-Saz8b2_01asg9IQ-w",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://radio.uchile.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Tele13 Radio",
+    "logo": "https://graph.facebook.com/Tele13Radio/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/5c915613519bce27671c4caa?volume=0",
+        "https://tele13radio.cl/"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/audio/5c915613519bce27671c4caa/live.m3u8",
+        "https://unlimited1-cl-isp.dps.live/t13radio/t13radio.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCQcmb3lvx7hZCoOXvcCvgBg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://tele13radio.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "La MetroFM",
+    "logo": "https://lametrofm.cl/wp-content/uploads/2025/03/LOGO_2025_fm-removebg-preview1.png",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/metropolitanatv",
+        "https://audio.streaminghd.cl:2000/stream/estacionmetropolitana/;stream.mp3"
+      ],
+      "m3u8_url": [
+        "https://jireh-3-hls-video-cl-movistar.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/metropolitanatv/livestream1/chunks.m3u8",
+        "https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8"
+      ],
+      "yt_id": "UC1NcCfxvIYT_JxCjquphGSg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://lametrofm.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "AGRICULTURA TV",
+    "logo": "https://graph.facebook.com/RadioAgricultura/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/921tv",
+        "https://infiny.stream/listen/agricultura/",
+        "https://rudo.video/live/agceventos"
+      ],
+      "m3u8_url": [
+        "https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8",
+        "https://unlimited2-cl-isp.dps.live/921tv/921tv.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCBkkqRIsRTbio4W7MwAZiEw",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.radioagricultura.cl/en-vivo-3/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "¡Llegó la hora!",
+    "logo": "https://graph.facebook.com/RadioAgricultura/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCIVwrJN2-qiSnECgALA3rzA",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.radioagricultura.cl/podcast_programas/llego-la-hora/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "La nuestra",
+    "logo": "https://graph.facebook.com/LaNuestra.cl/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/ln"
+      ],
+      "m3u8_url": [
+        "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCt1bAR9jH-EZsVhafYQ3eCA",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.lanuestra.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Súbela Radio",
+    "logo": "https://graph.facebook.com/subelaradio/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/6580414b99f9d36397019551?volume=0"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/6580414b99f9d36397019551.m3u8"
+      ],
+      "yt_id": "UC2XAmdUgYy23fkg5nC6Spag",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.subela.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Pauta",
+    "logo": "https://graph.facebook.com/pauta.cl/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/pautatv"
+      ],
+      "m3u8_url": [
+        "https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCiy1wN5P8nYj_oJK1vdZTRw",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.pauta.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Radio Puangue Curacaví",
+    "logo": "https://radiopuanguecuracavi.cl/wp-content/uploads/2024/11/Logo.png",
+    "señales": {
+      "iframe_url": [
+        "https://sonic.mallocohosting.cl/8036/stream"
+      ],
+      "m3u8_url": [
+        "https://micanal.ovh/livestreams/242.7KDFJNBISVRZ.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://radiopuanguecuracavi.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "Nina FM",
+    "logo": "https://graph.facebook.com/ninaladiferente/picture?width=800&height=800",
+    "señales": {
+      "iframe_url": [
+        "https://sonic-us.arkeo.cl/8236/stream/"
+      ],
+      "m3u8_url": [
+        "https://tv1.ninatv.cl/web/stream.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://ninafm.cl/",
+    "país": "cl",
+    "categoria": "Música"
+  },
+  {
+    "nombre": "TVN",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/33/Logotipo_de_Televisi%C3%B2n_Nacional_de_Chile.svg",
+    "señales": {
+      "iframe_url": [
+        "https://www.tvn.cl/en-vivo"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist-v/555c9a91eb4886825b07ee7b.m3u8",
+        "https://marine2.miplay.cl/tvnchile/index.m3u8"
+      ],
+      "yt_id": "UCaVaCaiG6qRzDiJDuEGKOhQ",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.youtube.com/channel/UCaVaCaiG6qRzDiJDuEGKOhQ",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "TV Chile",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Logotipo_de_TV_Chile.svg",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/533adcc949386ce765657d7c?volume=0"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.tvn.cl/tvchile/envivo",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "TVN 3",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/TVN_3_2023.svg/320px-TVN_3_2023.svg.png",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/5653641561b4eba30a7e4929?volume=0"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.tvn.cl/tvn3",
+    "país": "cl",
+    "categoria": "Cultura"
+  },
+  {
+    "nombre": "NTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/1/18/Logotipo_de_NTV.svg",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/5aaabe9e2c56420918184c6d?volume=0"
+      ],
+      "m3u8_url": [
+        "https://marine2.miplay.cl/ntv/playlist.m3u8"
+      ],
+      "yt_id": "UC-qGzxz4cJjbWCdYndyO1gg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.tvn.cl/ntv",
+    "país": "cl",
+    "categoria": "Cultura"
+  },
+  {
+    "nombre": "Teleseries y series TVN",
+    "logo": "https://i.pinimg.com/736x/73/8c/06/738c06db140ef99b6f190d9e0a1867e6.jpg",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCJwtKyJIfr31zI077EnQTXg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.youtube.com/channel/UCJwtKyJIfr31zI077EnQTXg",
+    "país": "cl",
+    "categoria": "Entretenimiento"
+  },
+  {
+    "nombre": "Mega",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/93/Logotipo_de_Mega_%282015-2020%29.svg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/mega"
+      ],
+      "m3u8_url": [
+        "https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8",
+        "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCEpId-jtRABuZyX6D2z6FZQ",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "megatvoficial"
+    },
+    "sitio_oficial": "https://www.mega.cl/",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "Canal 13",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Emblema_del_Canal_13_Chile.svg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/c13"
+      ],
+      "m3u8_url": [
+        "https://redirector.dps.live/hls/13cl/playlist.m3u8",
+        "https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/13popup/13popup.smil/playlist.m3u8"
+      ],
+      "yt_id": "UC91GfMv1YV60P6lX7jC4X_w",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "canal13cl"
+    },
+    "sitio_oficial": "https://www.13.cl/en-vivo",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "Trece Chile",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Emblema_del_Canal_13_Chile.svg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/13cl"
+      ],
+      "m3u8_url": [
+        "https://redirector.dps.live/hls/13cl/playlist.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.13.cl/en-vivo",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "Canal 13 Cultura",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Emblema_del_Canal_13_Chile.svg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/13cultura"
+      ],
+      "m3u8_url": [
+        "https://redirector.dps.live/hls/13cultura/playlist.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.13.cl/en-vivo",
+    "país": "cl",
+    "categoria": "Cultura"
+  },
+  {
+    "nombre": "Canal 13 Entretención",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Emblema_del_Canal_13_Chile.svg",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/13entretencion"
+      ],
+      "m3u8_url": [
+        "https://redirector.dps.live/hls/13entretencion/playlist.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.13.cl/en-vivo",
+    "país": "cl",
+    "categoria": "Entretenimiento"
+  },
+  {
+    "nombre": "Chilevisión",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/Chilevisi%C3%B3n_2018.png",
+    "señales": {
+      "iframe_url": [
+        "https://www.chilevision.cl/senal-online"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/5f80ba0ec5125307612f0088.m3u8"
+      ],
+      "yt_id": "UCm0-fV3vV8M_0vWunC3vY_g",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.chilevision.cl/senal-online",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "La Red",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/53/Logo_La_Red_2011.png",
+    "señales": {
+      "iframe_url": [
+        "https://www.lared.cl/senal-online"
+      ],
+      "m3u8_url": [
+        "https://lared-cl-movistar.dps.live/lared/lared.smil/playlist.m3u8"
+      ],
+      "yt_id": "UC_CgE70_i4V2G434n4V_Ljg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.lared.cl/",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "TV+",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_TVmas_2018.png",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/5c544e3b75497441584be394?volume=0"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/5c544e3b75497441584be394.m3u8"
+      ],
+      "yt_id": "UCy2Vp-S7N4K4W9iN5uR-p7w",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.tvmas.cl/",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "Telecanal",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/05/Telecanal_2015.png",
+    "señales": {
+      "iframe_url": [
+        "https://telecanal.cl/envivo/"
+      ],
+      "m3u8_url": [
+        "https://5eaccbab48461.streamlock.net/telecanal/telecanal/playlist.m3u8"
+      ],
+      "yt_id": "UC-p_l7gL_fU16W8x7uYv9Sg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://telecanal.cl/",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "UCTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Logotipo_de_UCTV_2024.png",
+    "señales": {
+      "iframe_url": [
+        "https://mdstrm.com/live-stream/6179354973307b0825317730?volume=0"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/6179354973307b0825317730.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.13.cl/uctv/",
+    "país": "cl",
+    "categoria": "Cultura"
+  },
+  {
+    "nombre": "STGO TV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_STGO_TV.png",
+    "señales": {
+      "iframe_url": [
+        "https://www.santiagotv.cl/"
+      ],
+      "m3u8_url": [
+        "https://mdstrm.com/live-stream-playlist/5f6a4e3b75497441584be394.m3u8"
+      ],
+      "yt_id": "UCY_yE8-I_X-Yp1E-Yf-Q-0A",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.santiagotv.cl/",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "TVR - Televisión Regional",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Logo_TVR_Chile.png",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/tvr"
+      ],
+      "m3u8_url": [
+        "https://unlimited2-cl-isp.dps.live/tvr/tvr.smil/playlist.m3u8"
+      ],
+      "yt_id": "",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.tvr.cl/",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "Canal 9 BioBioTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Canal_9_Bio-B%C3%ADo_Televisi%C3%B3n.png",
+    "señales": {
+      "iframe_url": [
+        "https://rudo.video/live/c9"
+      ],
+      "m3u8_url": [
+        "https://unlimited1-cl-isp.dps.live/c9/c9.smil/playlist.m3u8"
+      ],
+      "yt_id": "UCvM3c8rmdApmk-g22shZ7w",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.canal9.cl/",
+    "país": "cl",
+    "categoria": "General"
+  },
+  {
+    "nombre": "Telesur",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Telesur_2017.png",
+    "señales": {
+      "iframe_url": [
+        "https://www.telesurtv.net/pages/Especiales/EsenVivo/index.html"
+      ],
+      "m3u8_url": [
+        "https://telesur.cl.ch-isp.dps.live/telesur/telesur.smil/playlist.m3u8"
+      ],
+      "yt_id": "UC7SIn_6Vn6W_pWbKOnBAtnw",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.telesurtv.net/",
+    "país": "ve",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "NASA TV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_TV_logo.png",
+    "señales": {
+      "iframe_url": [
+        "https://www.nasa.gov/multimedia/nasatv/index.html"
+      ],
+      "m3u8_url": [
+        "https://ntv-public.akamaized.net/hls/live/2014049/ntv-public/master.m3u8"
+      ],
+      "yt_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": "nasa"
+    },
+    "sitio_oficial": "https://www.nasa.gov/multimedia/nasatv/",
+    "país": "us",
+    "categoria": "Ciencia"
+  },
+  {
+    "nombre": "SpaceX",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCtI0Hodo5o5dUb67FeUjDeA",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.spacex.com/",
+    "país": "us",
+    "categoria": "Ciencia"
+  },
+  {
+    "nombre": "Blue Origin",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCtfozhWfwvXUTnR7PV3t5g",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.blueorigin.com/",
+    "país": "us",
+    "categoria": "Ciencia"
+  },
+  {
+    "nombre": "Virgin Galactic",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UClcvOr7LV8tlJwJvkNMmnKg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.virgingalactic.com/",
+    "país": "us",
+    "categoria": "Ciencia"
+  },
+  {
+    "nombre": "euronews (Español)",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://euronews-euronews-spanish-2-us.tcl.wurl.tv/playlist.m3u8"
+      ],
+      "yt_id": "UCpXmN7XvJ3-K76MInGIsrVw",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://es.euronews.com/en-directo",
+    "país": "eu",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "DW (Español)",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://dwstream72.akamaized.net/hls/live/2014530/dwstream72/index.m3u8"
+      ],
+      "yt_id": "UCT6A7YkYv3IOnuOQ_f7i-yQ",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.dw.com/es/tv/s-100470",
+    "país": "de",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "RT (Español)",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://rt-esp.akamaized.net/hls/live/2014525/rt-esp/index.m3u8"
+      ],
+      "yt_id": "UC_CgE70_i4V2G434n4V_Ljg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://actualidad.rt.com/en_vivo",
+    "país": "ru",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "France 24 (Español)",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://france24-es-f24-v2.tcl.wurl.tv/playlist.m3u8"
+      ],
+      "yt_id": "UC_CgE70_i4V2G434n4V_Ljg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.france24.com/es/en-vivo",
+    "país": "fr",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "BBC News (Global)",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://bbc-news-global-1-us.tcl.wurl.tv/playlist.m3u8"
+      ],
+      "yt_id": "UC_CgE70_i4V2G434n4V_Ljg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.bbc.com/news",
+    "país": "gb",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "Sky News",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://skynews-skynews-2-us.tcl.wurl.tv/playlist.m3u8"
+      ],
+      "yt_id": "UCoMdktPbSTiEsS_vA0G-G9Q",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://news.sky.com/watch-live",
+    "país": "gb",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "ABC News Live",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://abcnews-abcnews-1-us.tcl.wurl.tv/playlist.m3u8"
+      ],
+      "yt_id": "UC_CgE70_i4V2G434n4V_Ljg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://abcnews.go.com/Live",
+    "país": "us",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "CBS News",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://cbsn-us-1-us.tcl.wurl.tv/playlist.m3u8"
+      ],
+      "yt_id": "UC_CgE70_i4V2G434n4V_Ljg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.cbsnews.com/live/",
+    "país": "us",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "Bloomberg Television",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://bloomberg-bloomberg-2-us.tcl.wurl.tv/playlist.m3u8"
+      ],
+      "yt_id": "UC_CgE70_i4V2G434n4V_Ljg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.bloomberg.com/live",
+    "país": "us",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "Business Video News",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://bvnews-bvnews-1-bd.tcl.wurl.tv/playlist.m3u8"
+      ],
+      "yt_id": "UC_CgE70_i4V2G434n4V_Ljg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.bvnews24.com/live/",
+    "país": "bd",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "Al Jazeera English",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [
+        "https://live-hls-web-aje.getaj.net/AJE/03.m3u8"
+      ],
+      "yt_id": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.aljazeera.com/live/",
+    "país": "qa",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "AlJazeera Channel قناة الجزيرة",
+    "logo": "",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCfiwzLy-8yKzIbsmZTzxDgw",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.aljazeera.com/live/",
+    "país": "qa",
+    "categoria": "Noticias"
+  },
+  {
+    "nombre": "Vatican News",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/41/Vatican_News_2017_(Icon).png/",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UC7E-LYc1wivk33iyt5bR5zQ",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.vaticannews.va/en.html",
+    "país": "it",
+    "categoria": "Religioso"
+  },
+  {
+    "nombre": "Vatican News English",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/41/Vatican_News_2017_(Icon).png/",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCxIsefyl9g9A5SGWA4FvGIA",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.vaticannews.va/en.html",
+    "país": "it",
+    "categoria": "Religioso"
+  },
+  {
+    "nombre": "Vatican News Español",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/41/Vatican_News_2017_(Icon).png/",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCnB5vfb9FMMNTnC6-kAT3fQ",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.vaticannews.va/en.html",
+    "país": "it",
+    "categoria": "Religioso"
+  },
+  {
+    "nombre": "Vatican News Italiano",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/41/Vatican_News_2017_(Icon).png/",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCkwbN2a1L1H6P9rcA7FhAqg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.vaticannews.va/en.html",
+    "país": "it",
+    "categoria": "Religioso"
+  },
+  {
+    "nombre": "Vatican News Português",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/41/Vatican_News_2017_(Icon).png/",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCGYSq4b4DXmtK4jyq6r-FYg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.vaticannews.va/en.html",
+    "país": "it",
+    "categoria": "Religioso"
+  },
+  {
+    "nombre": "Vatican News Français",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/41/Vatican_News_2017_(Icon).png/",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UCQxVySG5g2aC-Uz9NhpyiFg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.vaticannews.va/en.html",
+    "país": "it",
+    "categoria": "Religioso"
+  },
+  {
+    "nombre": "Vatican News Deutsch",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/41/Vatican_News_2017_(Icon).png/",
+    "señales": {
+      "iframe_url": [],
+      "m3u8_url": [],
+      "yt_id": "UC4ndSG692MXx_zZlIKMYsdg",
+      "yt_embed": "",
+      "yt_playlist": "",
+      "twitch_id": ""
+    },
+    "sitio_oficial": "https://www.vaticannews.va/en.html",
+    "país": "it",
+    "categoria": "Religioso"
+  }
+]

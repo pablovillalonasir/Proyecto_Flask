@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}404 — Canal no encontrado{% endblock %}
+
+{% block content %}
+<section class="error-section">
+  <div class="error-inner">
+    <div class="error-code">404</div>
+    <h2 class="error-title">Canal no encontrado</h2>
+    <p class="error-sub">El canal que buscas no existe o ha sido eliminado.</p>
+    <a href="{{ url_for('canales') }}" class="btn-explore">Volver al directorio &rarr;</a>
+  </div>
+</section>
+{% endblock %}

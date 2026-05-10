@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}CanalStream — Directorio de Canales en Vivo{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <a href="{{ url_for('canales') }}" class="hero-logo-link" title="Ver todos los canales">
+      <div class="hero-play-wrap">
+        <div class="hero-play-circle">
+          <span class="hero-play-icon">&#9654;</span>
+        </div>
+        <div class="hero-signal-rings">
+          <span class="ring ring1"></span>
+          <span class="ring ring2"></span>
+          <span class="ring ring3"></span>
+        </div>
+      </div>
+      <h1 class="hero-title">CanalStream</h1>
+      <p class="hero-sub">Tu directorio de televisión y radio en vivo</p>
+    </a>
+    <a href="{{ url_for('canales') }}" class="btn-explore">Explorar canales &rarr;</a>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat">
+      <span class="stat-num">100+</span>
+      <span class="stat-label">Canales</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">10+</span>
+      <span class="stat-label">Países</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">6</span>
+      <span class="stat-label">Categorías</span>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}CanalStream{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner">
+      <a href="{{ url_for('index') }}" class="logo-link">
+        <span class="logo-icon">&#9654;</span>
+        <span class="logo-text">CanalStream</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="{{ url_for('index') }}" {% if request.endpoint == 'index' %}class="active"{% endif %}>Inicio</a></li>
+        <li><a href="{{ url_for('canales') }}" {% if request.endpoint == 'canales' %}class="active"{% endif %}>Canales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <p>CanalStream &copy; 2025 &mdash; Directorio de canales en vivo</p>
+  </footer>
+</body>
+</html>

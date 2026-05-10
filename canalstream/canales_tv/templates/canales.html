@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% block title %}Canales — CanalStream{% endblock %}
+
+{% block content %}
+<section class="canales-section">
+  <div class="section-header">
+    <h2 class="section-title">Directorio de Canales</h2>
+    <p class="section-sub">{{ total }} resultado{% if total != 1 %}s{% endif %} encontrado{% if total != 1 %}s{% endif %}</p>
+  </div>
+
+  <!-- FORMULARIO DE BÚSQUEDA -->
+  <form class="search-form" method="GET" action="{{ url_for('canales') }}">
+    <div class="search-row">
+      <div class="field-group">
+        <label for="q">Buscar por nombre</label>
+        <input type="text" id="q" name="q" placeholder="Ej: CNN, Radio, BBC…" value="{{ q }}">
+      </div>
+
+      <div class="field-group">
+        <label for="categoria">Categoría</label>
+        <select id="categoria" name="categoria">
+          <option value="">Todas las categorías</option>
+          {% for cat in categorias %}
+          <option value="{{ cat }}" {% if cat == categoria %}selected{% endif %}>{{ cat }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label for="pais">País</label>
+        <select id="pais" name="pais">
+          <option value="">Todos los países</option>
+          {% for p in paises %}
+          <option value="{{ p }}" {% if p == pais %}selected{% endif %}>{{ p | upper }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label for="orden">Orden</label>
+        <select id="orden" name="orden">
+          <option value="asc" {% if orden == 'asc' %}selected{% endif %}>A → Z</option>
+          <option value="desc" {% if orden == 'desc' %}selected{% endif %}>Z → A</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-search">Buscar</button>
+      <a href="{{ url_for('canales') }}" class="btn-reset">Limpiar</a>
+    </div>
+  </form>
+
+  <!-- TABLA DE RESULTADOS -->
+  {% if canales %}
+  <div class="table-wrap">
+    <table class="canales-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Logo</th>
+          <th>Nombre</th>
+          <th>Categoría</th>
+          <th>País</th>
+          <th>Señales</th>
+          <th>Detalle</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for canal in canales %}
+        <tr>
+          <td class="td-num">{{ loop.index }}</td>
+          <td class="td-logo">
+            {% if canal.logo %}
+            <img src="{{ canal.logo }}" alt="{{ canal.nombre }}" class="canal-logo" loading="lazy" onerror="this.style.display='none'">
+            {% else %}
+            <span class="no-logo">&#9654;</span>
+            {% endif %}
+          </td>
+          <td class="td-name"><strong>{{ canal.nombre }}</strong></td>
+          <td><span class="badge badge-{{ canal.categoria | lower | replace(' ', '-') }}">{{ canal.categoria }}</span></td>
+          <td class="td-pais">
+            <span class="flag-code">{{ canal.país | upper }}</span>
+          </td>
+          <td class="td-signals">
+            {% set total_signals = canal.señales.iframe_url | length + canal.señales.m3u8_url | length %}
+            {% if canal.señales.yt_id %}<span class="sig-tag yt">YT</span>{% endif %}
+            {% if canal.señales.twitch_id %}<span class="sig-tag tw">Twitch</span>{% endif %}
+            {% if canal.señales.m3u8_url %}<span class="sig-tag m3">M3U8</span>{% endif %}
+            {% if canal.señales.iframe_url %}<span class="sig-tag ifr">iFrame</span>{% endif %}
+          </td>
+          <td>
+            <a href="{{ url_for('detalle', canal_id=canal.id) }}" class="btn-detail">Ver &rarr;</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty-state">
+    <span class="empty-icon">📡</span>
+    <p>No se encontraron canales con esos criterios.</p>
+    <a href="{{ url_for('canales') }}" class="btn-explore">Ver todos los canales</a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

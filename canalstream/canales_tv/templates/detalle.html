@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block title %}{{ canal.nombre }} — CanalStream{% endblock %}
+
+{% block content %}
+<section class="detalle-section">
+  <a href="{{ url_for('canales') }}" class="back-link">&larr; Volver al listado</a>
+
+  <div class="detalle-card">
+    <div class="detalle-header">
+      {% if canal.logo %}
+      <div class="detalle-logo-wrap">
+        <img src="{{ canal.logo }}" alt="{{ canal.nombre }}" class="detalle-logo" onerror="this.parentElement.style.display='none'">
+      </div>
+      {% endif %}
+      <div class="detalle-title-block">
+        <h1 class="detalle-nombre">{{ canal.nombre }}</h1>
+        <div class="detalle-meta">
+          <span class="badge badge-{{ canal.categoria | lower | replace(' ', '-') }}">{{ canal.categoria }}</span>
+          <span class="flag-code large">{{ canal.país | upper }}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="detalle-body">
+
+      {% if canal.sitio_oficial %}
+      <div class="info-row">
+        <span class="info-label">Sitio oficial</span>
+        <a href="{{ canal.sitio_oficial }}" target="_blank" rel="noopener" class="info-link">{{ canal.sitio_oficial }}</a>
+      </div>
+      {% endif %}
+
+      <!-- SEÑALES -->
+      <div class="signals-section">
+        <h3 class="signals-title">Señales disponibles</h3>
+
+        {% if canal.señales.yt_id %}
+        <div class="signal-block">
+          <h4 class="signal-type yt">▶ YouTube</h4>
+          <a href="https://www.youtube.com/channel/{{ canal.señales.yt_id }}" target="_blank" class="signal-link">
+            youtube.com/channel/{{ canal.señales.yt_id }}
+          </a>
+        </div>
+        {% endif %}
+
+        {% if canal.señales.twitch_id %}
+        <div class="signal-block">
+          <h4 class="signal-type tw">🎮 Twitch</h4>
+          <a href="https://www.twitch.tv/{{ canal.señales.twitch_id }}" target="_blank" class="signal-link">
+            twitch.tv/{{ canal.señales.twitch_id }}
+          </a>
+        </div>
+        {% endif %}
+
+        {% if canal.señales.iframe_url %}
+        <div class="signal-block">
+          <h4 class="signal-type ifr">🖥 iFrame / Web</h4>
+          <ul class="signal-list">
+            {% for url in canal.señales.iframe_url %}
+            <li><a href="{{ url }}" target="_blank" class="signal-link">{{ url }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+
+        {% if canal.señales.m3u8_url %}
+        <div class="signal-block">
+          <h4 class="signal-type m3">📡 M3U8 / HLS</h4>
+          <ul class="signal-list">
+            {% for url in canal.señales.m3u8_url %}
+            <li><code class="m3u8-url">{{ url }}</code></li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+
+        {% if not canal.señales.yt_id and not canal.señales.twitch_id and not canal.señales.iframe_url and not canal.señales.m3u8_url %}
+        <p class="no-signals">No hay señales registradas para este canal.</p>
+        {% endif %}
+      </div>
+
+    </div>
+  </div>
+</section>
+{% endblock %}
